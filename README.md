@@ -26,8 +26,6 @@
 
 <a href="https://github.com/abhishekbabu62">GitHub</a>
 
-<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
-
 <!-- gitskins:architecture -->
 ### How [NextStop](https://github.com/abhishekbabu62/NextStop) works
 
@@ -38,7 +36,6 @@ NextStop is a railway reservation app: a static customer frontend (GitHub Pages)
   <img alt="Architecture diagram of abhishekbabu62/NextStop" src="https://www.gitskins.com/api/repo-diagram/image?owner=abhishekbabu62&amp;repo=NextStop&amp;theme=light&amp;v=1798015177986">
 </picture></a>
 
-<sub>Drawn from the code by <a href="https://www.gitskins.com">GitSkins</a></sub>
 <!-- /gitskins:architecture -->
 <!-- gitskins:architecture -->
 ### How [AceCast](https://github.com/abhishekbabu62/AceCast) works
@@ -50,5 +47,4 @@ AceCast is a React Native weather app.
   <img alt="Architecture diagram of abhishekbabu62/AceCast" src="https://www.gitskins.com/api/repo-diagram/image?owner=abhishekbabu62&amp;repo=AceCast&amp;theme=light&amp;v=1798015090162">
 </picture></a>
 
-<sub>Drawn from the code by <a href="https://www.gitskins.com">GitSkins</a></sub>
 <!-- /gitskins:architecture -->
